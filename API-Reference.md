@@ -776,8 +776,8 @@ symbol规则： 基础币种+计价币种。如btc-usdt, bz-usdt, eth-usdt 以�
      {
        "coinType": 币种,
        "totalAmount": 总资产,
-       "available": 冻结数量,
-       "frozen": 可用资产数量,
+       "available": 可用资产数量,
+       "frozen": 冻结数量,
        "depositFlag": 是否可充值,
        "withdrawFlag": 是否可提现
      }
