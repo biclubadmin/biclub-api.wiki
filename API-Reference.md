@@ -707,7 +707,7 @@ symbol规则： 基础币种+计价币种。如btc-usdt, bz-usdt, eth-usdt 以�
  {
     "symbol":"btc-usdt",
 	"direct":"1",
-        "status":"0,1,2,3",
+    "status":"0,1,2,3",
 	"size":1,
     "timestamp":1535955784075,
     "accessKey":"4f47445f-efc3-4063-ae56-1165b357c747",
