@@ -664,6 +664,7 @@ symbol规则： 基础币种+计价币种。如btc-usdt, bz-usdt, eth-usdt 以�
  | ------- | ----- | ------ | ----- | ----- | ----  |
  | symbol    | true  | string | 交易对   |    | btc-usdt, bz-usdt, eth-usdt ...|
  | direct    | true  | string | 方向   |    | 全部、0买入、1卖出 |
+ | status    | true  | string | 订单状态   |    | 0:挂单、1:部分成交、2:部分成交撤销、3:已撤销、4:全部成交 |
  | size    | true  | int | 数量   |    |  |
  | accessKey    | true  | string | accessKey   |    | |
  | timestamp    | true  | string | 时间戳   |    | |
@@ -706,6 +707,7 @@ symbol规则： 基础币种+计价币种。如btc-usdt, bz-usdt, eth-usdt 以�
  {
     "symbol":"btc-usdt",
 	"direct":"1",
+        "status":"0,1,2,3",
 	"size":1,
     "timestamp":1535955784075,
     "accessKey":"4f47445f-efc3-4063-ae56-1165b357c747",
