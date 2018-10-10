@@ -357,6 +357,7 @@ symbol规则： 基础币种+计价币种。如btc-usdt, bz-usdt, eth-usdt 以�
 ``` 
 访问根路径：https://api.biclub.com/api/trade
 symbol规则： 基础币种+计价币种。如btc-usdt, bz-usdt, eth-usdt 以此类推
+异常错误码：50004：请求超时 50005：请求频繁
 ```
 
  
