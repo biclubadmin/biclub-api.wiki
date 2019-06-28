@@ -3,7 +3,7 @@
 
 #### 
 ``` 
-访问根路径：https://api.biclub.com/api/market
+访问根路径：https://api.biclub.io/api/market
 symbol规则： 基础币种+计价币种。如btc-usdt, bz-usdt, eth-usdt 以此类推
 ```
 
@@ -14,7 +14,7 @@ symbol规则： 基础币种+计价币种。如btc-usdt, bz-usdt, eth-usdt 以�
  例：
  
  ```
- https://api.biclub.com/api/market/common/symbols
+ https://api.biclub.io/api/market/common/symbols
  ```
  
  #### GET /market/common/symbols 获取最新交易对
@@ -72,7 +72,7 @@ symbol规则： 基础币种+计价币种。如btc-usdt, bz-usdt, eth-usdt 以�
  例：
  
  ```
- https://api.biclub.com/api/market/tickers?symbol=bz-usdt
+ https://api.biclub.io/api/market/tickers?symbol=bz-usdt
  ```
  
  #### GET /market/tickers 获取市场24小时成交量数据
@@ -144,7 +144,7 @@ symbol规则： 基础币种+计价币种。如btc-usdt, bz-usdt, eth-usdt 以�
  例：
  
  ```
- https://api.biclub.com/api/market/depth?symbol=btc-usdt
+ https://api.biclub.io/api/market/depth?symbol=btc-usdt
  ```
  
  #### GET /market/depth 获取交易对市场挂单深度信息
@@ -206,7 +206,7 @@ symbol规则： 基础币种+计价币种。如btc-usdt, bz-usdt, eth-usdt 以�
  例：
  
  ```
- https://api.biclub.com/api/market/trades?symbol=bz-usdt&size=10
+ https://api.biclub.io/api/market/trades?symbol=bz-usdt&size=10
  ```
  
  #### GET /market/trades 获取交易对最新成交信息
@@ -271,7 +271,7 @@ symbol规则： 基础币种+计价币种。如btc-usdt, bz-usdt, eth-usdt 以�
  例：
  
  ```
- https://api.biclub.com/api/market/history/kline?symbol=btc-usdt&period=30&size=3
+ https://api.biclub.io/api/market/history/kline?symbol=btc-usdt&period=30&size=3
  ```
  
  #### GET /market/history 获取交易对K线信息
@@ -355,7 +355,7 @@ symbol规则： 基础币种+计价币种。如btc-usdt, bz-usdt, eth-usdt 以�
  
  #### 
 ``` 
-访问根路径：https://api.biclub.com/api/trade
+访问根路径：https://api.biclub.io/api/trade
 symbol规则： 基础币种+计价币种。如btc-usdt, bz-usdt, eth-usdt 以此类推
 异常错误码：50004：请求超时 50005：请求频繁
 ```
@@ -368,7 +368,7 @@ symbol规则： 基础币种+计价币种。如btc-usdt, bz-usdt, eth-usdt 以�
  例：
  
  ```
- https://api.biclub.com/api/trade/order/orders/place
+ https://api.biclub.io/api/trade/order/orders/place
  ```
  
  #### POST /trade/order/orders/place 下单操作
@@ -435,7 +435,7 @@ symbol规则： 基础币种+计价币种。如btc-usdt, bz-usdt, eth-usdt 以�
  例：
  
  ```
- https://api.biclub.com/api/trade/order/orders/cancel
+ https://api.biclub.io/api/trade/order/orders/cancel
  ```
  
  #### POST /trade/order/orders/cancel 取消订单操作
@@ -498,7 +498,7 @@ symbol规则： 基础币种+计价币种。如btc-usdt, bz-usdt, eth-usdt 以�
  例：
  
  ```
- https://api.biclub.com/api/trade/order/orders/batchcancel
+ https://api.biclub.io/api/trade/order/orders/batchcancel
  ```
  
  #### POST /trade/order/orders/batchcancel 批量取消订单操作
@@ -562,7 +562,7 @@ symbol规则： 基础币种+计价币种。如btc-usdt, bz-usdt, eth-usdt 以�
  例：
  
  ```
- https://api.biclub.com/api/trade/order/orders/consign
+ https://api.biclub.io/api/trade/order/orders/consign
  ```
  
  #### POST /trade/order/orders/consign 获取指定委托单
@@ -652,7 +652,7 @@ symbol规则： 基础币种+计价币种。如btc-usdt, bz-usdt, eth-usdt 以�
  例：
  
  ```
- https://api.biclub.com/api/trade/order/orders/consigns
+ https://api.biclub.io/api/trade/order/orders/consigns
  ```
  
  #### POST /trade/order/orders/consigns 获取委托单列表
@@ -747,7 +747,7 @@ symbol规则： 基础币种+计价币种。如btc-usdt, bz-usdt, eth-usdt 以�
  例：
  
  ```
- https://api.biclub.com/api/trade/account/balance/list
+ https://api.biclub.io/api/trade/account/balance/list
  ```
  
  #### POST /trade/account/balance/list 获取账户资产列表
@@ -826,7 +826,7 @@ symbol规则： 基础币种+计价币种。如btc-usdt, bz-usdt, eth-usdt 以�
  例：
  
  ```
- https://api.biclub.com/api/trade/account/deposit/address
+ https://api.biclub.io/api/trade/account/deposit/address
  ```
  
  #### POST /trade/account/deposit/address 获取充值地址
